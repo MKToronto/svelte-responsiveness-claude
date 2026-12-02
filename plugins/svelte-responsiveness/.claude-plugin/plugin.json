@@ -1,0 +1,15 @@
+{
+  "name": "svelte-responsiveness",
+  "displayName": "Svelte Responsiveness Claude",
+  "version": "0.1.0",
+  "description": "Keep Svelte navigation responsive with retained state and background revalidation.",
+  "author": {
+    "name": "Svelte Responsiveness"
+  },
+  "keywords": [
+    "svelte",
+    "sveltekit",
+    "performance",
+    "navigation"
+  ]
+}

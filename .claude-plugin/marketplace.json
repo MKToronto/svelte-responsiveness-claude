@@ -1,0 +1,14 @@
+{
+  "name": "svelte-responsiveness-local",
+  "owner": {
+    "name": "Svelte Responsiveness"
+  },
+  "description": "Svelte responsiveness guidance for Claude Code.",
+  "plugins": [
+    {
+      "name": "svelte-responsiveness",
+      "source": "./plugins/svelte-responsiveness",
+      "description": "Keep Svelte navigation responsive with retained state and background revalidation."
+    }
+  ]
+}
