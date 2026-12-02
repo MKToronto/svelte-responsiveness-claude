@@ -43,3 +43,5 @@ claude --plugin-dir ./plugins/svelte-responsiveness
 - Whether hidden views can pause their own refresh work while active backend jobs continue.
 
 [Read the skill](plugins/svelte-responsiveness/skills/svelte-responsiveness/SKILL.md) or see its [implementation patterns](plugins/svelte-responsiveness/skills/svelte-responsiveness/references/patterns.md).
+
+Looking for the [Codex edition](https://github.com/MKToronto/svelte-responsiveness-codex)?
